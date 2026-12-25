@@ -1,0 +1,22 @@
+# Contribution rates as a share of the monthly wage.
+# Check them against the official BPJS pages before real use: caps change every year
+# and the work accident rate (jkk) depends on the risk class of the business.
+
+[ketenagakerjaan.jht]   # old age savings
+employee = "0.02"
+employer = "0.037"
+[ketenagakerjaan.jp]    # pension, wage cap from March 2026
+employee = "0.01"
+employer = "0.02"
+cap = 11_086_300
+[ketenagakerjaan.jkk]   # work accident, low risk class
+employee = "0"
+employer = "0.0054"
+[ketenagakerjaan.jkm]   # death benefit
+employee = "0"
+employer = "0.003"
+
+[kesehatan.health]
+employee = "0.01"
+employer = "0.04"
+cap = 12_000_000
